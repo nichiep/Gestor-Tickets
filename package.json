@@ -1,0 +1,17 @@
+{
+  "name": "gestor-tickets",
+  "version": "1.0.0",
+  "description": "API REST para registrar y seguir incidencias de soporte técnico (mesa de ayuda).",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "keywords": ["soporte-it", "api-rest", "express", "sqlite", "nodejs"],
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^11.3.0",
+    "express": "^4.21.0"
+  }
+}
