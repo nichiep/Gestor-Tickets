@@ -54,7 +54,7 @@ test/           tests con el runner nativo de Node (node:test)
 ## Ideas para mejorar
 - Autenticación (técnicos vs. solicitantes) y asignación de tickets a un técnico.
 - Historial de cambios por ticket y comentarios.
-- Una interfaz web para cargar y ver tickets.
+- Una interfaz web para cargar y ver tickets.(Listo)
 
 ## Licencia
 MIT
